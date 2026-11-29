@@ -59,9 +59,11 @@ if st.button("Pour pratiquer le calcul mental") :
 
 #Version
 
-st.write("Version 2.3.60")
+st.write("Version 2.4.60")
 
 st.markdown("""
+-**2.4.60**  
+Ajout d'élement dans la banque de question d'instrumentation : Questions en lien avec la matière du première examen.  
 -**2.3.60**  
 Correction d'erreurs d'affichage.  
 -**2.3.55**  
